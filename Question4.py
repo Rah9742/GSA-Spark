@@ -46,7 +46,7 @@ def main():
     url = "https://www.gsa-spark.com/speedtest/a4157ef2-2933-42bf-bd9d-0c19211cdc98"
 
     chrome_options = Options()
-    # chrome_options.add_argument("--headless=new")   # optional for speed
+    # chrome_options.add_argument("--headless=new")   # Toggles if browser is shown, optional for speed
     chrome_options.add_argument("--disable-gpu")
     chrome_options.add_argument("--no-sandbox")
 
@@ -61,7 +61,6 @@ def main():
         result = n1 + n2
 
         # Fill answer box
-        print(result)
         answer_input = driver.find_element(By.ID, "answer")
         answer_input.send_keys(str(result))
 
