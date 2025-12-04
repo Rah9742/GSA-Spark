@@ -151,6 +151,6 @@ N = 40
 t = 60
 P = 0.7
 
-print(f"Monte Carlo: {iterative_check(N, t, P)}")
-print(f"Solution: {solution(N, t, P)}")
-print(f"Chat GPT: {expected_jumps(N, t, P)}")
+print(f"{'Monte Carlo':<25} {iterative_check(N, t, P)}")
+print(f"{'Solution':<25} {solution(N, t, P)}")
+print(f"{'ChatGPT':<25} {expected_jumps(N, t, P)}")
