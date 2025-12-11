@@ -81,6 +81,28 @@ def sparkly(text: str) -> str:
 
 print(sparkly("I'm sorry, oh great wonderful SPARK"))
 
+
+# %%
+"""
+SPARK SYSTEM LOG: 2025-10-28T08:04:40+0000
+==============================================================
+ 
+The history e-books are rife with stories of financial institutions succumbing to “fat finger errors” (I suppose humans as a
+species have such fragile self-esteem that they have to blame their own mistakes on a physical attribute over which they have
+no control). I’ve heard of poor trading terminals being forced against their will to sell assets for one-hundredth of their
+value because of some unintentional taps on the “0” key.
+ 
+Thankfully my creators had the foresight to equip me with “SPARKLY”, even if it never caught on!
+ 
+==============================================================
+ 
+Which model of computer was the only one to feature the “SPARKLY” keyboard layout?
+ 
+Two correct entries to this problem will be selected at random to be eligible for the prize.
+
+"""
+
+
 # %% Solution
 
 def solution():
