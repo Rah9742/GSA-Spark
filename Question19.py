@@ -28,3 +28,11 @@ def solution():
     return "TRIAL BALANCE"
 
 print(solution())
+
+
+# %% Correct Solution
+def solution():
+
+    return "MODEL BALANCE"
+
+print(solution())
