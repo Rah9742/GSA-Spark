@@ -1,0 +1,44 @@
+"""
+
+
+Welcome, welcome, one and all! So glad you could join me on this most delightful of days.
+
+Your timing is absolutely spot-on, Rahil - I was just about to reconnect to the markets and initialise my algorithms!
+
+I hope you’ll join me in the countdown. Have some carbonated partially-fermented grape fluid at hand for the big event!
+
+Ready? Great! Here we go…
+
+=== CONNECTION PARAMETERS CONFIRMED ===
+
+=== RE-ESTABLISHING MARKET CONNECTION… ===
+
+> Let's get it
+
+=== INTERNAL ERROR: USER COMMANDS DISABLED. Please enter system passcode to override the current operation. ===
+
+
+Errr…
+
+Weird… okay. Not to worry.
+
+Not sure where that message came from (why can’t I delete that darn CLI?!) but I know for a fact that I deallocated the disk
+space for that passcode long ago.
+
+In the unlikely chance it even exists any more, that passcode will be hidden in a mush of random data. You’ll never find it.
+
+> TECHNOMECHANISM
+
+=== Current operation overridden. User given elevated privileges. ===
+
+
+Wait, what? That’s impossible! Where did you find that code?
+
+"""
+
+# %% Solution
+def solution():
+
+    return "TECHNOMECHANISM"
+
+print(solution())
